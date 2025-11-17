@@ -1,0 +1,9 @@
+[Security]
+EAP-Method=PEAP
+EAP-Identity=network_user
+EAP-PEAP-Phase2-Method=MSCHAPV2
+EAP-PEAP-Phase2-Identity=network_user
+EAP-PEAP-Phase2-Password=network_pass
+
+[Settings]
+AutoConnect=true
